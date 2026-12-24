@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: EugeneErg/workflows/.github/workflows/php-ci.yml@main
+    with:
+      php-versions: '["8.3", "8.4", "8.5"]'
+      extensions: mbstring
+      min-php: '' # the whole matrix starts at the minimum already
