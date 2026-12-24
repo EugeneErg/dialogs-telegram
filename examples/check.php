@@ -33,7 +33,7 @@ $bot = new CheckBot($telegram, new class() implements ClockInterface {
 }, $username);
 echo 'Open ', $bot->invite(), "\nor write /check to @", $username, ". Ctrl+C stops it.\n";
 $polling = $telegram->longPolling(Duration::seconds(5));
-$isOnce = in_array('--once', $argv, true);
+$isOnce = getopt('', ['once']) === ['once' => false];
 $checked = null;
 $wrong = [];
 
