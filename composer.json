@@ -1,0 +1,43 @@
+{
+  "name": "eugene-erg/dialogs-telegram",
+  "description": "Telegram for eugene-erg/dialogs: sends the messages of dialogs by a bot and reads its updates",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "ext-mbstring": "*",
+    "eugene-erg/dialogs": "^0.3.1",
+    "eugeneerg/telegram-bot-api-client": "^1.0",
+    "psr/clock": "^1.0",
+    "psr/http-message": "^1.1 || ^2.0"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.95",
+    "nyholm/psr7": "^1.8",
+    "phpstan/phpstan": "^2.2",
+    "phpunit/phpunit": "^12.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "EugeneErg\\DialogsTelegram\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "EugeneErg\\DialogsTelegram\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": false
+    },
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "scripts": {
+    "lint": "php-cs-fixer fix --dry-run --diff",
+    "lint:fix": "php-cs-fixer fix",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "test": "phpunit"
+  }
+}
