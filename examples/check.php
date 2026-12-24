@@ -1,10 +1,6 @@
 <?php
 
 declare(strict_types=1);
-//
-// Use a bot made for tests: messages that wait for it will be read. It keeps nothing: stop it, and it forgets all.
-//
-// With --once it stops when the check is over, and fails if anything was wrong: for GitHub Actions, see live.yml.
 
 use EugeneErg\DialogsTelegram\Tests\Support\Check\CheckBot;
 use EugeneErg\DialogsTelegram\Tests\Support\Check\Checked;
@@ -14,6 +10,10 @@ use EugeneErg\TelegramBotApiClient\Telegram;
 use Psr\Clock\ClockInterface;
 
 require __DIR__ . '/../vendor/autoload.php';
+
+// A live check: run it, write /check to the bot and answer six questions.
+// Use a bot made for tests: messages that wait for it will be read. It keeps nothing: stop it, and it forgets all.
+// With --once it stops when the check is over, and fails if anything was wrong: for GitHub Actions, see live.yml.
 
 $token = getenv('TELEGRAM_BOT_TOKEN');
 
