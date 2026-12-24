@@ -5,8 +5,11 @@
 stands between them: it sends the messages of dialogs by a bot and reads its updates.
 
 ```shell
-composer require eugene-erg/dialogs-telegram
+composer require eugene-erg/dialogs-telegram nyholm/psr7
 ```
+
+The client of Telegram needs some implementation of PSR-17 to make its requests. `nyholm/psr7` is one; leave it out if your
+project has another, that of Guzzle or Laminas for example.
 
 PHP 8.3 or newer. Until 1.0 a minor version may change what is public.
 
