@@ -108,5 +108,8 @@ TELEGRAM_BOT_TOKEN=123:abc php examples/check.php
 
 It asks six questions in the bot and says what is wrong. Take a bot made for tests.
 
+Without a computer: put the token into the secret `TELEGRAM_BOT_TOKEN` of a fork, run the workflow "Live check" and write
+`/check` to the bot.
+
 `FakeTelegram` of the client stands in for Telegram in tests:
 [ours](https://github.com/EugeneErg/dialogs-telegram/blob/main/tests/TalkTest.php) go the whole way through it.
